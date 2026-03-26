@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fekri Batiment, votre artisan de confiance pour tous vos travaux de construction et rénovation à Montpellier (34080). Qualité, respect des délais et devis gratuit.">
+    <title>Fekri Batiment | Entreprise de Bâtiment et Rénovation à Montpellier</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#f59e0b', // Amber 500
+                            600: '#d97706', // Amber 600
+                            700: '#b45309', // Amber 700
+                        },
+                        slate: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans text-gray-700 antialiased bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- HEADER STICKY -->
+    <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md shadow-sm z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-500 text-white p-2 rounded-lg">
+                        <i class="fa-solid fa-trowel-bricks text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-bold text-2xl text-slate-900 tracking-tight">Fekri Batiment</span>
+                        <p class="text-xs text-gray-500 font-medium">Artisan Bâtiment à Montpellier</p>
+                    </div>
+                </div>
+                <div>
+                    <a href="tel:0467168430" class="hidden md:inline-flex items-center justify-center gap-2 bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white font-semibold py-2.5 px-6 rounded-lg shadow-md transform transition-all hover:scale-105 hover:shadow-lg">
+                        <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                        04 67 16 84 30
+                    </a>
+                    <!-- Mobile Call Button -->
+                    <a href="tel:0467168430" class="md:hidden bg-brand-500 text-white p-3 rounded-full shadow-md flex items-center justify-center">
+                        <i class="fa-solid fa-phone text-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (PAS Framework) -->
+    <section class="relative pt-20 pb-32 lg:pt-32 lg:pb-40 flex items-center min-h-[90vh]">
+        <div class="absolute inset-0 z-0">
+            <img src="https://loremflickr.com/1920/1080/construction" alt="Chantier de construction et rénovation à Montpellier" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-slate-900/80 bg-gradient-to-t from-slate-900 via-slate-900/80 to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-2/3">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/20 border border-brand-500/30 text-brand-400 text-sm font-semibold mb-6">
+                    <i class="fa-solid fa-location-dot"></i> Intervient à Montpellier (34080) et alentours
+                </div>
+                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Ne laissez plus vos projets de rénovation <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-yellow-400">virer au cauchemar.</span>
+                </h1>
+                
+                <!-- PAS: Problème & Agitation -->
+                <p class="text-lg sm:text-xl text-gray-300 mb-4 font-light leading-relaxed">
+                    Trouver un artisan fiable pour ses travaux est souvent une source d'angoisse : devis incompréhensibles, retards à répétition, malfaçons ou chantiers laissés à l'abandon... Ces mauvaises surprises coûtent cher, en temps et en argent.
+                </p>
+                
+                <!-- PAS: Solution -->
+                <p class="text-xl text-white font-medium mb-10 border-l-4 border-brand-500 pl-4">
+                    <strong class="text-brand-400">Fekri Batiment</strong> est votre solution locale de confiance. Nous garantissons un travail soigné, des prix transparents et un respect strict des délais pour que vous retrouviez enfin l'esprit tranquille.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="tel:0467168430" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-white text-lg font-bold py-4 px-8 rounded-xl shadow-[0_0_20px_rgba(245,158,11,0.4)] transform transition-all hover:-translate-y-1">
+                        <i class="fa-solid fa-bolt text-yellow-200"></i>
+                        Intervention d'Urgence
+                    </a>
+                    <a href="#services" class="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white text-lg font-bold py-4 px-8 rounded-xl transition-all">
+                        Découvrir nos services
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hidden lg:block lg:w-1/3">
+                <!-- Trust Badge -->
+                <div class="bg-white/10 backdrop-blur-md p-8 rounded-2xl border border-white/10 text-center">
+                    <div class="w-20 h-20 mx-auto bg-brand-500 rounded-full flex items-center justify-center mb-4 shadow-lg shadow-brand-500/30">
+                        <i class="fa-solid fa-star text-3xl text-white"></i>
+                    </div>
+                    <div class="flex justify-center gap-1 text-yellow-400 mb-2 text-xl">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-white font-heading font-bold text-2xl mb-1">Note de 5/5</p>
+                    <p class="text-gray-300 text-sm">Sur la base des avis Google Maps vérifiés</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOS SERVICES -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Nos Services de Bâtiment à Montpellier</h2>
+                <div class="w-24 h-1 bg-brand-500 mx-auto mb-6 rounded-full"></div>
+                <p class="text-lg text-gray-600">
+                    Forts de notre expérience, nous vous accompagnons sur l'ensemble de vos projets de construction et de rénovation avec le même souci du détail.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/renovation" alt="Rénovation intérieure Montpellier" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 text-white font-heading font-bold text-xl flex items-center gap-2">
+                            <i class="fa-solid fa-house-chimney text-brand-500"></i> Rénovation Complète
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            De la démolition aux finitions, nous repensons vos espaces de vie. Que ce soit pour moderniser un appartement ancien ou réhabiliter une maison, notre équipe gère tout de A à Z.
+                        </p>
+                        <a href="tel:0467168430" class="text-brand-600 font-semibold flex items-center gap-2 hover:text-brand-700 transition-colors">
+                            Demander un devis <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/masonry" alt="Maçonnerie Générale Montpellier" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 text-white font-heading font-bold text-xl flex items-center gap-2">
+                            <i class="fa-solid fa-trowel text-brand-500"></i> Maçonnerie Générale
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Création d'ouvertures, montage de murs, coulage de dalles ou extensions. Nos artisans maçons réalisent des travaux solides et durables, conformes aux normes de construction.
+                        </p>
+                        <a href="tel:0467168430" class="text-brand-600 font-semibold flex items-center gap-2 hover:text-brand-700 transition-colors">
+                            Demander un devis <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:scale-105 transition-all duration-300 group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/builder" alt="Aménagement et Finitions Montpellier" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 text-white font-heading font-bold text-xl flex items-center gap-2">
+                            <i class="fa-solid fa-paint-roller text-brand-500"></i> Aménagements & Finitions
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Revêtements de sols, pose de cloisons, isolation ou peinture. Nous apportons la touche finale qui transformera votre habitat en un lieu confortable et esthétique.
+                        </p>
+                        <a href="tel:0467168430" class="text-brand-600 font-semibold flex items-center gap-2 hover:text-brand-700 transition-colors">
+                            Demander un devis <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <a href="tel:0467168430" class="inline-flex items-center gap-3 bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 px-10 rounded-xl shadow-lg transform transition hover:scale-105">
+                    Parlez-nous de votre projet au 04 67 16 84 30
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- POURQUOI NOUS CHOISIR -->
+    <section class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <!-- Decoration de fond -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-brand-500/10 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4">Pourquoi faire appel à Fekri Batiment ?</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Votre satisfaction est notre priorité. Nous mettons un point d'honneur à offrir un service de qualité supérieure à nos clients dans l'Hérault.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                <!-- Avantage 1 -->
+                <div class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 transition-colors">
+                    <div class="w-16 h-16 mx-auto bg-brand-500/20 text-brand-500 rounded-2xl flex items-center justify-center text-3xl mb-6 transform -rotate-6">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Devis Gratuit & Détaillé</h3>
+                    <p class="text-gray-400">Aucune mauvaise surprise. Nos devis sont clairs, transparents et établis rapidement après l'étude de vos besoins.</p>
+                </div>
+
+                <!-- Avantage 2 -->
+                <div class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 transition-colors">
+                    <div class="w-16 h-16 mx-auto bg-brand-500/20 text-brand-500 rounded-2xl flex items-center justify-center text-3xl mb-6 transform rotate-3">
+                        <i class="fa-solid fa-hard-hat"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Fiabilité & Expertise</h3>
+                    <p class="text-gray-400">Des artisans qualifiés qui maîtrisent parfaitement les techniques de construction et de rénovation pour un résultat impeccable.</p>
+                </div>
+
+                <!-- Avantage 3 -->
+                <div class="p-6 rounded-2xl bg-slate-800/50 border border-slate-700 hover:border-brand-500/50 transition-colors">
+                    <div class="w-16 h-16 mx-auto bg-brand-500/20 text-brand-500 rounded-2xl flex items-center justify-center text-3xl mb-6 transform -rotate-3">
+                        <i class="fa-solid fa-stopwatch"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold mb-3">Respect des Délais</h3>
+                    <p class="text-gray-400">Un chantier livré en temps et en heure. Nous nous engageons sur un planning strict pour minimiser la gêne occasionnée.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVIS CLIENTS -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <div class="flex justify-center gap-1 text-yellow-400 mb-4 text-2xl">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-slate-900 mb-4">Ce que pensent nos clients</h2>
+                <p class="text-lg text-gray-600">Rejoignez nos clients satisfaits à Montpellier.</p>
+            </div>
+
+            <div class="max-w-2xl mx-auto">
+                <!-- Carte d'avis issue des données JSON -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-left absolute top-6 right-8 text-5xl text-brand-500/10"></i>
+                    
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://lh3.googleusercontent.com/a-/ALV-UjX3444Q4M9HWrac5cZCb-Y353TtJ5XA2HjTVoGjZE4aPVbWczZt=s128-c0x00000000-cc-rp-mo-ba3" alt="Photo de profil du client" class="w-14 h-14 rounded-full border-2 border-brand-500 object-cover">
+                        <div>
+                            <h4 class="font-bold text-slate-900">mhammad بلكيجbelkej</h4>
+                            <div class="flex items-center gap-2">
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-xs text-gray-500">il y a 2 ans</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-700 italic text-lg leading-relaxed">
+                        "Un service 5 étoiles ! Fekri Batiment a su répondre parfaitement à mes attentes. Le professionnalisme, l'écoute et la qualité du travail réalisé sont incontestables. Je recommande vivement cette entreprise pour tous vos travaux."
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center gap-2 text-sm text-gray-500">
+                        <i class="fa-brands fa-google text-blue-500"></i> Avis vérifié sur Google Maps
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="tel:0467168430" class="text-brand-600 font-bold hover:text-brand-700 hover:underline transition-all text-lg">
+                    Vous aussi, exigez la qualité. Appelez le 04 67 16 84 30.
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                
+                <!-- Info Entreprise -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-brand-500 text-white p-2 rounded-lg">
+                            <i class="fa-solid fa-trowel-bricks text-xl"></i>
+                        </div>
+                        <span class="font-heading font-bold text-2xl text-white">Fekri Batiment</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Votre partenaire privilégié pour tous vos projets de rénovation et de construction. L'artisanat de qualité, au service de votre habitat.
+                    </p>
+                    <a href="tel:0467168430" class="inline-flex items-center gap-3 bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-6 rounded-lg transition-colors w-full sm:w-auto justify-center">
+                        <i class="fa-solid fa-phone"></i> 04 67 16 84 30
+                    </a>
+                </div>
+
+                <!-- Coordonnées -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-xl mb-6 border-b border-slate-700 pb-2 inline-block">Coordonnées</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i class="fa-solid fa-location-dot mt-1 text-brand-500"></i>
+                            <span>6 Rue Cr lou Terral<br>34080 Montpellier<br>France</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-400">
+                            <i class="fa-solid fa-phone text-brand-500"></i>
+                            <a href="tel:0467168430" class="hover:text-brand-400 transition-colors">04 67 16 84 30</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Horaires -->
+                <div>
+                    <h4 class="text-white font-heading font-bold text-xl mb-6 border-b border-slate-700 pb-2 inline-block">Horaires d'ouverture</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between items-center">
+                            <span>Lundi - Vendredi</span>
+                            <span class="text-white font-medium">08:00 - 18:00</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span>Samedi</span>
+                            <span class="text-white font-medium">Sur rendez-vous</span>
+                        </li>
+                        <li class="flex justify-between items-center text-brand-400">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 p-4 bg-slate-800 rounded-lg border border-slate-700">
+                        <p class="text-sm text-gray-300 flex items-center gap-2">
+                            <i class="fa-solid fa-triangle-exclamation text-yellow-500"></i>
+                            Disponibilité en urgence possible. N'hésitez pas à nous appeler.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm text-center md:text-left">
+                    &copy; 2024 Fekri Batiment - Artisan Montpellier. Tous droits réservés.
+                </p>
+                <div class="text-gray-500 text-sm flex gap-4">
+                    <span class="hover:text-white cursor-pointer transition-colors">Mentions légales</span>
+                    <span class="hover:text-white cursor-pointer transition-colors">Politique de confidentialité</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
